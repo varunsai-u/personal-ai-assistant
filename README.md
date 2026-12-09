@@ -1,5 +1,23 @@
 # Personal AI Assistant
 
+
+## 👨‍💻 Collaboration & Contributions
+
+**Personal AI Assistant** was developed collaboratively with Charith.
+
+### My Contributions
+
+- Developed and integrated custom tools using Google ADK.
+- Implemented date and time functionality.
+- Worked on long-term memory using Gemini Embeddings and Qdrant.
+- Explored agent execution, tool calling and context management.
+
+### Contribution History
+
+- [Original collaborative repository](https://github.com/charithmbu/personal-ai-assistant)
+- [My development account](https://github.com/Varun10241)
+- [Commit history](https://github.com/charithmbu/personal-ai-assistant/commits/main)
+
 ## Day 1
 
 ### What I Did
